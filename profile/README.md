@@ -87,19 +87,19 @@
 | 4.02 | 20/10/2026 | a definir |
 | 4.03 | 22/10/2026 | a definir |
 | 4.04 | 27/10/2026 | grupos [3 e 4 horários](https://github.com/infoweb-logica/2026-pygame-grupo-a/) e [5 e 6 horários](https://github.com/infoweb-logica/2026-pygame-grupo-b/) |
-| 4.05 | 29/10/2026 | a definir |
-| 4.06 | 03/11/2026 | a definir |
-| 4.07 | 05/11/2026 | a definir |
-| 4.08 | 10/11/2026 | a definir |
-| 4.09 | 12/11/2026 | a definir |
-| 4.10 | 17/11/2026 | a definir |
-| 4.11 | 19/11/2026 | a definir |
-| 4.12 | 24/11/2026 | a definir |
-| 4.13 | 26/11/2026 | a definir |
-| 4.14 | 01/12/2026 | a definir |
-| 4.15 | 03/12/2026 | a definir |
-| 4.16 | 08/12/2026 | a definir |
-| 4.17 | 10/12/2026 | a definir |
-| 4.18 | 15/12/2026 | a definir |
+| 4.05 | 29/10/2026 | desenvolvimento de jogo eletrônico |
+| 4.06 | 03/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.07 | 05/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.08 | 10/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.09 | 12/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.10 | 17/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.11 | 19/11/2026 | desenvolvimento de jogo eletrônico |
+| 4.12 | 24/11/2026 | [EXPOTEC'2026](https://expotec.cnat.ifrn.edu.br/) |
+| 4.13 | 26/11/2026 | [EXPOTEC'2026](https://expotec.cnat.ifrn.edu.br/) |
+| 4.14 | 01/12/2026 | DLJ'2026<br>desenvolvimento do jogo eletrônico |
+| 4.15 | 03/12/2026 | DLJ'2026<br>desenvolvimento do jogo eletrônico |
+| 4.16 | 08/12/2026 | [wgti](https://wgti.cnat.ifrn.edu.br/) |
+| 4.17 | 10/12/2026 | apresentação dos jogos eletrônicos |
+| 4.18 | 15/12/2026 | apresentação dos jogos eletrônicos |
 | 4.19 | 17/12/2026 | **fim do 4o bimestre**<br />entrega de resultado do bimestre e final |
 | ---- | 21-23/12/2026 | Provas finais |
